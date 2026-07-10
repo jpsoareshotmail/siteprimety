@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inteligência Artificial – Primety</title>
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../chat.css" />
+  <link rel="stylesheet" href="service-page.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#6366f1"/><path d="M10 8h7.5a5.5 5.5 0 0 1 0 11H14v5h-4V8z" fill="white"/><path d="M14 12h3a2 2 0 1 1 0 4h-3v-4z" fill="#a78bfa"/></svg></span><span>Prime<span class="logo-ty">ty</span></span></a>
+      <nav><ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#about">Sobre Nós</a></li>
+        <li class="has-dropdown">
+        <a href="../index.html#service" class="dropdown-toggle">Serviços <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <ul class="nav-dropdown">
+          <li><a href="desenvolvimento-web.html"><span class="dd-icon">🖥️</span>Desenvolvimento Web</a></li>
+          <li><a href="aplicativos-mobile.html"><span class="dd-icon">📱</span>Aplicativos Mobile</a></li>
+          <li><a href="solucoes-em-nuvem.html"><span class="dd-icon">☁️</span>Soluções em Nuvem</a></li>
+          <li><a href="ui-ux-design.html"><span class="dd-icon">🎨</span>UI / UX Design</a></li>
+          <li><a href="inteligencia-artificial.html"><span class="dd-icon">🤖</span>Inteligência Artificial</a></li>
+          <li><a href="consultoria-tecnica.html"><span class="dd-icon">🔧</span>Consultoria Técnica</a></li>
+          <li><a href="service-desk-noc.html"><span class="dd-icon">📞</span>Service Desk &amp; NOC</a></li>
+        </ul>
+      </li>
+        <li><a href="../index.html#contact">Contato</a></li>
+      </ul></nav>
+      <a href="../index.html#contact" class="btn btn-nav">Fale Conosco</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="sp-hero">
+    <div class="sp-hero-bg">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="rg" cx="25%" cy="40%" r="60%"><stop offset="0%" stop-color="#1e3a8a" stop-opacity=".5"/><stop offset="100%" stop-color="#0B1437" stop-opacity="0"/></radialGradient>
+          <radialGradient id="rg2" cx="80%" cy="60%" r="50%"><stop offset="0%" stop-color="#4f46e5" stop-opacity=".35"/><stop offset="100%" stop-color="#0B1437" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1440" height="600" fill="url(#rg)"/><rect width="1440" height="600" fill="url(#rg2)"/>
+        <g stroke="rgba(99,102,241,.07)" stroke-width="1">
+          <line x1="0" y1="120" x2="1440" y2="120"/><line x1="0" y1="240" x2="1440" y2="240"/><line x1="0" y1="360" x2="1440" y2="360"/><line x1="0" y1="480" x2="1440" y2="480"/>
+          <line x1="240" y1="0" x2="240" y2="600"/><line x1="480" y1="0" x2="480" y2="600"/><line x1="720" y1="0" x2="720" y2="600"/><line x1="960" y1="0" x2="960" y2="600"/><line x1="1200" y1="0" x2="1200" y2="600"/>
+        </g>
+        <circle cx="1100" cy="150" r="180" fill="rgba(99,102,241,.05)"/><circle cx="200" cy="400" r="120" fill="rgba(124,58,237,.05)"/>
+      </svg>
+    </div>
+    <div class="container sp-hero-inner">
+      <div>
+        <div class="sp-breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="../index.html#service">Serviços</a><span>/</span>Inteligência Artificial</div>
+        <div class="sp-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/><path d="M22 6l-3 3-3-3"/></svg>
+          Agentes de IA
+        </div>
+        <h1 class="sp-title"><span>Agentes de IA</span><br/>para o seu negócio</h1>
+        <p class="sp-desc">Implemente agentes de inteligência artificial que trabalham por você 24 horas por dia — automatizando tarefas repetitivas, melhorando o atendimento e acelerando o crescimento da sua empresa.</p>
+        <div class="hero-actions">
+          <a href="../index.html#contact" class="btn btn-primary">Solicitar Orçamento</a>
+          <a href="#agentes" class="btn btn-ghost">Ver Agentes <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="sp-hero-visual">
+        <div class="sp-icon-big">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1" fill="currentColor"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAT DESTAQUE -->
+  <section class="sp-overview" style="background: var(--surface);">
+    <div class="container sp-overview-grid">
+      <div class="sp-overview-text">
+        <h2>Por que implementar<br/>agentes de IA agora?</h2>
+        <p>Centenas de pequenas e médias empresas já estão usando inteligência artificial para simplificar o dia a dia. A jornada pode parecer complexa, mas com a abordagem certa está mais fácil do que nunca começar.</p>
+        <p>Um agente de IA não substitui sua equipe — ele amplifica as capacidades humanas, cuida das tarefas repetitivas e libera seus colaboradores para o que realmente importa.</p>
+      </div>
+      <div class="sp-highlights">
+        <div class="sp-highlight-item" style="flex-direction:column; align-items:flex-start; gap:4px; padding: 20px; background: rgba(99,102,241,.07); border-radius: 12px; margin-bottom: 12px;">
+          <strong style="font-size:2rem; color: var(--accent);">41%</strong>
+          <span style="font-size:.85rem; color: var(--text-muted);">do tempo dos profissionais é desperdiçado em tarefas repetitivas e de baixo valor</span>
+        </div>
+        <div class="sp-highlight-item" style="flex-direction:column; align-items:flex-start; gap:4px; padding: 20px; background: rgba(99,102,241,.07); border-radius: 12px; margin-bottom: 12px;">
+          <strong style="font-size:2rem; color: var(--accent);">85%</strong>
+          <span style="font-size:.85rem; color: var(--text-muted);">dos profissionais de TI concordam que a qualidade dos resultados da IA depende diretamente da qualidade dos dados</span>
+        </div>
+        <div class="sp-highlight-item" style="flex-direction:column; align-items:flex-start; gap:4px; padding: 20px; background: rgba(99,102,241,.07); border-radius: 12px;">
+          <strong style="font-size:2rem; color: var(--accent);">71%</strong>
+          <span style="font-size:.85rem; color: var(--text-muted);">dos clientes acreditam que é importante que uma pessoa valide os resultados da IA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPOS DE AGENTES -->
+  <section class="sp-features" id="agentes">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Soluções</p>
+        <h2 class="section-title">5 tipos de agentes de IA</h2>
+        <p class="section-sub">Escolha o agente ideal de acordo com as necessidades da sua empresa.</p>
+      </div>
+      <div class="sp-features-grid">
+
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h4>SDR — Desenvolvimento de Vendas</h4>
+          <p>Automatiza contatos proativos e qualificação de leads com disponibilidade 24h, reduzindo custo de atendimento e aumentando a satisfação dos clientes.</p>
+        </div>
+
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h4>Atendimento ao Cliente</h4>
+          <p>Chatbots inteligentes que oferecem atendimento instantâneo e resolvem as principais dúvidas dos clientes a qualquer hora, sem intervenção humana.</p>
+        </div>
+
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+          </div>
+          <h4>Campanha de Marketing</h4>
+          <p>Otimiza o desempenho de campanhas e personaliza a interação com o cliente, aumentando o ROI e gerando recomendações personalizadas de produto.</p>
+        </div>
+
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <h4>E-commerce — Assistente de Compras</h4>
+          <p>Aprimora as experiências de compra online, simplifica processos de vendas e entrega recomendações personalizadas que aumentam a conversão.</p>
+        </div>
+
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h4>Agente Colaborativo</h4>
+          <p>Facilita a comunicação interna e a gestão de projetos, melhorando a produtividade da equipe e simplificando os fluxos de trabalho operacionais.</p>
+        </div>
+
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <h4>Agentes Autônomos vs. Assistência</h4>
+          <p><strong>Autônomos:</strong> ideais para alto volume, disponibilidade 24h e tarefas de rotina. <strong>Assistência:</strong> ampliam agentes humanos em problemas complexos e interações personalizadas.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 PASSOS -->
+  <section class="sp-process" id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Metodologia</p>
+        <h2 class="section-title">5 passos para implementar</h2>
+        <p class="section-sub">Nossa abordagem estruturada garante uma implementação segura, eficiente e com ROI mensurável.</p>
+      </div>
+      <div class="sp-steps">
+        <div class="sp-step active">
+          <div class="sp-step-num">01</div>
+          <div class="sp-step-title">Estratégia</div>
+          <div class="sp-step-desc">Definimos seus objetivos, identificamos gargalos e mapeamos oportunidades de automação com ROI quantificável</div>
+        </div>
+        <div class="sp-step">
+          <div class="sp-step-num">02</div>
+          <div class="sp-step-title">Solução Ideal</div>
+          <div class="sp-step-desc">Avaliamos funcionalidades, personalização, integração, escalabilidade e segurança para escolher o agente certo</div>
+        </div>
+        <div class="sp-step">
+          <div class="sp-step-num">03</div>
+          <div class="sp-step-title">Criação & Deploy</div>
+          <div class="sp-step-desc">Construímos, personalizamos e implantamos o agente integrado aos seus sistemas e fluxos de trabalho</div>
+        </div>
+        <div class="sp-step">
+          <div class="sp-step-num">04</div>
+          <div class="sp-step-title">Boas Práticas</div>
+          <div class="sp-step-desc">Garantimos qualidade dos dados, segurança, conformidade (LGPD) e comportamento ético do agente</div>
+        </div>
+        <div class="sp-step">
+          <div class="sp-step-num">05</div>
+          <div class="sp-step-title">Evolução Contínua</div>
+          <div class="sp-step-desc">Monitoramos métricas, coletamos feedback e refinamos o agente continuamente para maximizar o desempenho</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE ENTREGAMOS -->
+  <section style="padding: 80px 0; background: var(--surface);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Capacidades</p>
+        <h2 class="section-title">O que você precisa considerar</h2>
+      </div>
+      <div class="sp-overview-grid">
+        <div class="sp-highlights">
+          <div class="sp-highlight-item"><div class="sp-check">✓</div>Defina as tarefas exatas que o agente realizará</div>
+          <div class="sp-highlight-item"><div class="sp-check">✓</div>Determine os canais: site, redes sociais, e-mail, WhatsApp</div>
+          <div class="sp-highlight-item"><div class="sp-check">✓</div>Especifique os dados que o agente pode acessar</div>
+          <div class="sp-highlight-item"><div class="sp-check">✓</div>Defina limites éticos e tom de comunicação da marca</div>
+          <div class="sp-highlight-item"><div class="sp-check">✓</div>Estabeleça quando escalar para atendimento humano</div>
+          <div class="sp-highlight-item"><div class="sp-check">✓</div>Configure métricas de sucesso: CSAT, resolução, conversão</div>
+        </div>
+        <div class="sp-overview-text">
+          <h2>Envolvimento humano:<br/>a chave do sucesso</h2>
+          <p>A IA amplifica as capacidades humanas — não as substitui. Mantemos sua liderança no controle das decisões estratégicas, com parâmetros claros para quando o agente deve escalar para um humano.</p>
+          <p>Supervisão contínua, treinamento da equipe e revisões regulares garantem que o agente permaneça alinhado aos objetivos e valores da sua empresa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGIES -->
+  <section class="sp-tech">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Stack</p>
+        <h2 class="section-title">Tecnologias que utilizamos</h2>
+      </div>
+      <div class="sp-tech-grid">
+        <div class="sp-tech-pill">OpenAI / GPT</div>
+        <div class="sp-tech-pill">Claude (Anthropic)</div>
+        <div class="sp-tech-pill">LangChain</div>
+        <div class="sp-tech-pill">HuggingFace</div>
+        <div class="sp-tech-pill">Python</div>
+        <div class="sp-tech-pill">RAG / Vector DB</div>
+        <div class="sp-tech-pill">Azure AI</div>
+        <div class="sp-tech-pill">AWS Bedrock</div>
+        <div class="sp-tech-pill">n8n / Zapier</div>
+        <div class="sp-tech-pill">WhatsApp API</div>
+        <div class="sp-tech-pill">CRM Integration</div>
+        <div class="sp-tech-pill">MLflow</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sp-cta">
+    <div class="container sp-cta-inner">
+      <h2>Pronto para colocar seu agente de IA para trabalhar?</h2>
+      <p>Junte-se às empresas que já estão usando inteligência artificial para simplificar o dia a dia, reduzir custos operacionais e crescer mais rápido.</p>
+      <div class="sp-cta-btns">
+        <a href="../index.html#contact" class="btn btn-white">Solicitar Orçamento</a>
+        <a href="../index.html#service" class="btn btn-ghost">Ver outros serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top"><div class="container footer-top-inner">
+      <div class="footer-brand"><a href="../index.html" class="footer-logo">Prime<span>ty</span></a><p>Transformando ideias em soluções tecnológicas há mais de 20 anos.</p></div>
+      <div class="footer-links">
+        <div class="footer-col"><h5>Navegação</h5><a href="../index.html">Home</a><a href="../index.html#about">Sobre Nós</a><a href="../index.html#service">Serviços</a><a href="../index.html#contact">Contato</a></div>
+        <div class="footer-col"><h5>Serviços</h5><a href="desenvolvimento-web.html">Desenvolvimento Web</a><a href="aplicativos-mobile.html">Aplicativos Mobile</a><a href="solucoes-em-nuvem.html">Soluções em Nuvem</a><a href="ui-ux-design.html">UI / UX Design</a><a href="inteligencia-artificial.html">Inteligência Artificial</a><a href="consultoria-tecnica.html">Consultoria Técnica</a><a href="service-desk-noc.html">Service Desk &amp; NOC</a></div>
+      </div>
+    </div></div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><p>&copy; 2026 Primety. Todos os direitos reservados.</p><p>Desenvolvido por <strong>Primety</strong></p></div></div>
+  </footer>
+  <script src="../main.js"></script>
+  <script src="../chat.js"></script>
+</body>
+</html>

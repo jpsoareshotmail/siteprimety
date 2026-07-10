@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Desk &amp; NOC – Primety</title>
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../chat.css" />
+  <link rel="stylesheet" href="service-page.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo"><span class="logo-icon"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#6366f1"/><path d="M10 8h7.5a5.5 5.5 0 0 1 0 11H14v5h-4V8z" fill="white"/><path d="M14 12h3a2 2 0 1 1 0 4h-3v-4z" fill="#a78bfa"/></svg></span><span>Prime<span class="logo-ty">ty</span></span></a>
+      <nav><ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#about">Sobre Nós</a></li>
+        <li class="has-dropdown">
+        <a href="../index.html#service" class="dropdown-toggle">Serviços <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <ul class="nav-dropdown">
+          <li><a href="desenvolvimento-web.html"><span class="dd-icon">🖥️</span>Desenvolvimento Web</a></li>
+          <li><a href="aplicativos-mobile.html"><span class="dd-icon">📱</span>Aplicativos Mobile</a></li>
+          <li><a href="solucoes-em-nuvem.html"><span class="dd-icon">☁️</span>Soluções em Nuvem</a></li>
+          <li><a href="ui-ux-design.html"><span class="dd-icon">🎨</span>UI / UX Design</a></li>
+          <li><a href="inteligencia-artificial.html"><span class="dd-icon">🤖</span>Inteligência Artificial</a></li>
+          <li><a href="consultoria-tecnica.html"><span class="dd-icon">🔧</span>Consultoria Técnica</a></li>
+          <li><a href="service-desk-noc.html"><span class="dd-icon">📞</span>Service Desk &amp; NOC</a></li>
+        </ul>
+      </li>
+        <li><a href="../index.html#contact">Contato</a></li>
+      </ul></nav>
+      <a href="../index.html#contact" class="btn btn-nav">Fale Conosco</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="sp-hero">
+    <div class="sp-hero-bg">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="rg" cx="25%" cy="40%" r="60%"><stop offset="0%" stop-color="#1e3a8a" stop-opacity=".5"/><stop offset="100%" stop-color="#0B1437" stop-opacity="0"/></radialGradient>
+          <radialGradient id="rg2" cx="80%" cy="60%" r="50%"><stop offset="0%" stop-color="#4f46e5" stop-opacity=".35"/><stop offset="100%" stop-color="#0B1437" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="1440" height="600" fill="url(#rg)"/><rect width="1440" height="600" fill="url(#rg2)"/>
+        <g stroke="rgba(99,102,241,.07)" stroke-width="1">
+          <line x1="0" y1="120" x2="1440" y2="120"/><line x1="0" y1="240" x2="1440" y2="240"/><line x1="0" y1="360" x2="1440" y2="360"/><line x1="0" y1="480" x2="1440" y2="480"/>
+          <line x1="240" y1="0" x2="240" y2="600"/><line x1="480" y1="0" x2="480" y2="600"/><line x1="720" y1="0" x2="720" y2="600"/><line x1="960" y1="0" x2="960" y2="600"/><line x1="1200" y1="0" x2="1200" y2="600"/>
+        </g>
+        <circle cx="1100" cy="150" r="180" fill="rgba(99,102,241,.05)"/><circle cx="200" cy="400" r="120" fill="rgba(124,58,237,.05)"/>
+      </svg>
+    </div>
+    <div class="container sp-hero-inner">
+      <div>
+        <div class="sp-breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="../index.html#service">Serviços</a><span>/</span>Service Desk &amp; NOC</div>
+        <div class="sp-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.14-.95a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Suporte &amp; NOC
+        </div>
+        <h1 class="sp-title"><span>Service Desk &amp; NOC</span><br/>suporte e monitoramento 24/7</h1>
+        <p class="sp-desc">Central de atendimento técnico e monitoramento proativo de infraestrutura para garantir disponibilidade, performance e continuidade do seu negócio em tempo integral.</p>
+        <div class="hero-actions">
+          <a href="../index.html#contact" class="btn btn-primary">Solicitar Proposta</a>
+          <a href="#features" class="btn btn-ghost">Ver Detalhes <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="sp-hero-visual">
+        <div class="sp-icon-big">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10" r="3"/><path d="M12 7v0M12 13v0"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="sp-overview">
+    <div class="container sp-overview-grid">
+      <div class="sp-overview-text">
+        <h2>Operação contínua com<br/>inteligência e agilidade</h2>
+        <p>Nosso Service Desk oferece atendimento humanizado e eficiente para todos os níveis de suporte técnico — do usuário final ao ambiente crítico de produção. Já o NOC garante visibilidade total da sua infraestrutura com monitoramento proativo 24 horas por dia, 7 dias por semana.</p>
+        <p>Combinados, evitam interrupções, reduzem o tempo de resposta a incidentes e liberam sua equipe interna para focar em inovação.</p>
+      </div>
+      <div class="sp-highlights">
+        <div class="sp-highlight-item"><div class="sp-check">✓</div>Atendimento N1, N2 e N3 com SLA definido</div>
+        <div class="sp-highlight-item"><div class="sp-check">✓</div>Monitoramento de infraestrutura 24/7/365</div>
+        <div class="sp-highlight-item"><div class="sp-check">✓</div>Gestão de chamados com abertura multicanal</div>
+        <div class="sp-highlight-item"><div class="sp-check">✓</div>Alertas proativos e resposta imediata a incidentes</div>
+        <div class="sp-highlight-item"><div class="sp-check">✓</div>Dashboards e relatórios de disponibilidade em tempo real</div>
+        <div class="sp-highlight-item"><div class="sp-check">✓</div>Processo baseado nas boas práticas ITIL</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="sp-features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Capacidades</p>
+        <h2 class="section-title">O que entregamos</h2>
+      </div>
+      <div class="sp-features-grid">
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.14-.95a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h4>Service Desk N1 / N2 / N3</h4>
+          <p>Suporte por e-mail, telefone, chat e portal. Triagem, diagnóstico e resolução nos três níveis com SLA garantido.</p>
+        </div>
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6l11 6 11-6"/><path d="M1 12l11 6 11-6"/></svg></div>
+          <h4>Monitoramento NOC 24/7</h4>
+          <p>Visibilidade contínua de servidores, redes, aplicações e serviços em nuvem com alertas automáticos e escalonamento imediato.</p>
+        </div>
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h4>Gestão de SLA</h4>
+          <p>Acordos de nível de serviço personalizados com rastreamento de tempo de atendimento, resolução e escalação automática.</p>
+        </div>
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+          <h4>Resposta a Incidentes</h4>
+          <p>Detecção, contenção e resolução de incidentes com playbooks documentados e equipe técnica especializada de plantão.</p>
+        </div>
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+          <h4>Relatórios e Dashboards</h4>
+          <p>Painéis em tempo real de disponibilidade, performance e histórico de chamados. Relatórios mensais executivos incluídos.</p>
+        </div>
+        <div class="sp-feat-card reveal">
+          <div class="sp-feat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h4>Segurança e Compliance</h4>
+          <p>Monitoramento de eventos de segurança (SIEM), gestão de patches e conformidade com LGPD, ISO 27001 e ITIL.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sp-process">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Metodologia</p>
+        <h2 class="section-title">Como operamos</h2>
+      </div>
+      <div class="sp-steps">
+        <div class="sp-step active"><div class="sp-step-num">01</div><div class="sp-step-title">Onboarding</div><div class="sp-step-desc">Mapeamento do ambiente, integrações e definição de SLA</div></div>
+        <div class="sp-step"><div class="sp-step-num">02</div><div class="sp-step-title">Monitoramento</div><div class="sp-step-desc">Ativação dos agentes e painéis NOC em tempo real</div></div>
+        <div class="sp-step"><div class="sp-step-num">03</div><div class="sp-step-title">Detecção</div><div class="sp-step-desc">Alertas proativos antes que o usuário perceba a falha</div></div>
+        <div class="sp-step"><div class="sp-step-num">04</div><div class="sp-step-title">Resolução</div><div class="sp-step-desc">Atendimento imediato com escalação controlada por nível</div></div>
+        <div class="sp-step"><div class="sp-step-num">05</div><div class="sp-step-title">Melhoria Contínua</div><div class="sp-step-desc">Análise de causa-raiz e relatórios para prevenir recorrência</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGIES -->
+  <section class="sp-tech">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Ferramentas &amp; Padrões</p>
+        <h2 class="section-title">Com o que trabalhamos</h2>
+      </div>
+      <div class="sp-tech-grid">
+        <div class="sp-tech-pill">ITIL v4</div>
+        <div class="sp-tech-pill">Zabbix</div>
+        <div class="sp-tech-pill">Grafana</div>
+        <div class="sp-tech-pill">Prometheus</div>
+        <div class="sp-tech-pill">PagerDuty</div>
+        <div class="sp-tech-pill">Jira Service Management</div>
+        <div class="sp-tech-pill">ServiceNow</div>
+        <div class="sp-tech-pill">Datadog</div>
+        <div class="sp-tech-pill">New Relic</div>
+        <div class="sp-tech-pill">Dynatrace</div>
+        <div class="sp-tech-pill">AWS CloudWatch</div>
+        <div class="sp-tech-pill">Azure Monitor</div>
+        <div class="sp-tech-pill">ISO 27001</div>
+        <div class="sp-tech-pill">SIEM</div>
+        <div class="sp-tech-pill">LGPD</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sp-cta">
+    <div class="container sp-cta-inner">
+      <h2>Sua operação merece suporte de alto nível?</h2>
+      <p>Fale com nossos especialistas e descubra como o Service Desk &amp; NOC da Primety pode garantir a continuidade do seu negócio.</p>
+      <div class="sp-cta-btns">
+        <a href="../index.html#contact" class="btn btn-white">Solicitar Proposta</a>
+        <a href="../index.html#service" class="btn btn-ghost">Ver outros serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top"><div class="container footer-top-inner">
+      <div class="footer-brand"><a href="../index.html" class="footer-logo">Prime<span>ty</span></a><p>Transformando ideias em soluções tecnológicas há mais de 20 anos.</p></div>
+      <div class="footer-links">
+        <div class="footer-col"><h5>Navegação</h5><a href="../index.html">Home</a><a href="../index.html#about">Sobre Nós</a><a href="../index.html#service">Serviços</a><a href="../index.html#contact">Contato</a></div>
+        <div class="footer-col"><h5>Serviços</h5><a href="desenvolvimento-web.html">Desenvolvimento Web</a><a href="aplicativos-mobile.html">Aplicativos Mobile</a><a href="solucoes-em-nuvem.html">Soluções em Nuvem</a><a href="ui-ux-design.html">UI / UX Design</a><a href="inteligencia-artificial.html">Inteligência Artificial</a><a href="consultoria-tecnica.html">Consultoria Técnica</a><a href="service-desk-noc.html">Service Desk &amp; NOC</a></div>
+      </div>
+    </div></div>
+    <div class="footer-bottom"><div class="container footer-bottom-inner"><p>&copy; 2026 Primety. Todos os direitos reservados.</p><p>Desenvolvido por <strong>Primety</strong></p></div></div>
+  </footer>
+
+  <script src="../main.js"></script>
+  <script src="../chat.js"></script>
+</body>
+</html>

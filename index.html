@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primety – Soluções Tecnológicas</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="chat.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo"><span class="logo-icon"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="8" fill="#6366f1"/><path d="M10 8h7.5a5.5 5.5 0 0 1 0 11H14v5h-4V8z" fill="white"/><path d="M14 12h3a2 2 0 1 1 0 4h-3v-4z" fill="#a78bfa"/></svg></span><span>Prime<span class="logo-ty">ty</span></span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Sobre Nós</a></li>
+          <li class="has-dropdown">
+          <a href="#service" class="dropdown-toggle">Serviços <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a>
+          <ul class="nav-dropdown">
+            <li><a href="servicos/desenvolvimento-web.html"><span class="dd-icon">🖥️</span>Desenvolvimento Web</a></li>
+            <li><a href="servicos/aplicativos-mobile.html"><span class="dd-icon">📱</span>Aplicativos Mobile</a></li>
+            <li><a href="servicos/solucoes-em-nuvem.html"><span class="dd-icon">☁️</span>Soluções em Nuvem</a></li>
+            <li><a href="servicos/ui-ux-design.html"><span class="dd-icon">🎨</span>UI / UX Design</a></li>
+            <li><a href="servicos/inteligencia-artificial.html"><span class="dd-icon">🤖</span>Inteligência Artificial</a></li>
+            <li><a href="servicos/consultoria-tecnica.html"><span class="dd-icon">🔧</span>Consultoria Técnica</a></li>
+            <li><a href="servicos/service-desk-noc.html"><span class="dd-icon">📞</span>Service Desk &amp; NOC</a></li>
+          </ul>
+        </li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn-nav">Fale Conosco</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <!-- Banner SVG de fundo -->
+    <div class="hero-banner" aria-hidden="true">
+      <svg class="banner-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <radialGradient id="rg1" cx="20%" cy="30%" r="60%">
+            <stop offset="0%" stop-color="#1e3a8a" stop-opacity=".6"/>
+            <stop offset="100%" stop-color="#0B1437" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="rg2" cx="80%" cy="70%" r="55%">
+            <stop offset="0%" stop-color="#7c3aed" stop-opacity=".5"/>
+            <stop offset="100%" stop-color="#0B1437" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="blur1">
+            <feGaussianBlur stdDeviation="2"/>
+          </filter>
+        </defs>
+
+        <!-- Base gradient fills -->
+        <rect width="1440" height="900" fill="url(#rg1)"/>
+        <rect width="1440" height="900" fill="url(#rg2)"/>
+
+        <!-- Grid lines -->
+        <g stroke="rgba(99,102,241,.08)" stroke-width="1">
+          <line x1="0" y1="100" x2="1440" y2="100"/>
+          <line x1="0" y1="200" x2="1440" y2="200"/>
+          <line x1="0" y1="300" x2="1440" y2="300"/>
+          <line x1="0" y1="400" x2="1440" y2="400"/>
+          <line x1="0" y1="500" x2="1440" y2="500"/>
+          <line x1="0" y1="600" x2="1440" y2="600"/>
+          <line x1="0" y1="700" x2="1440" y2="700"/>
+          <line x1="0" y1="800" x2="1440" y2="800"/>
+          <line x1="180" y1="0" x2="180" y2="900"/>
+          <line x1="360" y1="0" x2="360" y2="900"/>
+          <line x1="540" y1="0" x2="540" y2="900"/>
+          <line x1="720" y1="0" x2="720" y2="900"/>
+          <line x1="900" y1="0" x2="900" y2="900"/>
+          <line x1="1080" y1="0" x2="1080" y2="900"/>
+          <line x1="1260" y1="0" x2="1260" y2="900"/>
+        </g>
+
+        <!-- Network connection lines -->
+        <g stroke="rgba(129,140,248,.18)" stroke-width="1.5" fill="none">
+          <line x1="120" y1="180" x2="380" y2="320"/>
+          <line x1="380" y1="320" x2="600" y2="200"/>
+          <line x1="600" y1="200" x2="820" y2="380"/>
+          <line x1="820" y1="380" x2="1100" y2="260"/>
+          <line x1="1100" y1="260" x2="1320" y2="400"/>
+          <line x1="240" y1="520" x2="480" y2="680"/>
+          <line x1="480" y1="680" x2="700" y2="560"/>
+          <line x1="700" y1="560" x2="960" y2="720"/>
+          <line x1="960" y1="720" x2="1200" y2="600"/>
+          <line x1="120" y1="180" x2="240" y2="520"/>
+          <line x1="380" y1="320" x2="480" y2="680"/>
+          <line x1="600" y1="200" x2="700" y2="560"/>
+          <line x1="820" y1="380" x2="960" y2="720"/>
+          <line x1="1100" y1="260" x2="1200" y2="600"/>
+        </g>
+
+        <!-- Network nodes -->
+        <g fill="rgba(129,140,248,.5)" filter="url(#blur1)">
+          <circle cx="120" cy="180" r="5"/>
+          <circle cx="380" cy="320" r="7"/>
+          <circle cx="600" cy="200" r="5"/>
+          <circle cx="820" cy="380" r="8"/>
+          <circle cx="1100" cy="260" r="5"/>
+          <circle cx="1320" cy="400" r="6"/>
+          <circle cx="240" cy="520" r="5"/>
+          <circle cx="480" cy="680" r="7"/>
+          <circle cx="700" cy="560" r="5"/>
+          <circle cx="960" cy="720" r="6"/>
+          <circle cx="1200" cy="600" r="7"/>
+        </g>
+        <g fill="rgba(167,139,250,.8)">
+          <circle cx="120" cy="180" r="3"/>
+          <circle cx="380" cy="320" r="4"/>
+          <circle cx="600" cy="200" r="3"/>
+          <circle cx="820" cy="380" r="5"/>
+          <circle cx="1100" cy="260" r="3"/>
+          <circle cx="1320" cy="400" r="4"/>
+          <circle cx="240" cy="520" r="3"/>
+          <circle cx="480" cy="680" r="4"/>
+          <circle cx="700" cy="560" r="3"/>
+          <circle cx="960" cy="720" r="4"/>
+          <circle cx="1200" cy="600" r="4"/>
+        </g>
+
+        <!-- Geometric shapes -->
+        <polygon points="1200,80 1280,200 1120,200" fill="none" stroke="rgba(167,139,250,.12)" stroke-width="1.5"/>
+        <polygon points="1300,500 1400,660 1200,660" fill="none" stroke="rgba(99,102,241,.1)" stroke-width="1.5"/>
+        <rect x="60" y="600" width="120" height="120" fill="none" stroke="rgba(129,140,248,.1)" stroke-width="1.5" transform="rotate(20,120,660)"/>
+
+        <!-- Glowing orbs -->
+        <circle cx="280" cy="260" r="140" fill="rgba(99,102,241,.06)"/>
+        <circle cx="1100" cy="500" r="200" fill="rgba(124,58,237,.06)"/>
+        <circle cx="700" cy="700" r="120" fill="rgba(139,92,246,.05)"/>
+      </svg>
+    </div>
+
+    <div class="container hero-inner">
+      <!-- Left: text -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Empresa com +20 anos no mercado
+        </div>
+        <h1 class="hero-title">
+          Transformamos<br />
+          <span class="hero-gradient">Ideias</span> em<br />
+          Soluções Reais
+        </h1>
+        <p class="hero-desc">
+          Desenvolvemos tecnologia de ponta para empresas que querem crescer.
+          Design, código e estratégia em um só lugar.
+        </p>
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:20px; flex-wrap:wrap;">
+          <a href="servicos/inteligencia-artificial.html" style="display:inline-flex; align-items:center; gap:6px; background:rgba(99,102,241,.15); border:1px solid rgba(99,102,241,.35); color:var(--accent); border-radius:999px; padding:6px 14px; font-size:.78rem; font-weight:600; text-decoration:none; transition:all .2s;">
+            <span style="width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.5s infinite;display:inline-block;"></span>
+            🤖 Agentes de Inteligência Artificial
+          </a>
+          <a href="servicos/inteligencia-artificial.html" style="font-size:.78rem; color:var(--text-muted); text-decoration:underline; text-underline-offset:3px;">Saiba mais →</a>
+        </div>
+        <div class="hero-actions">
+          <a href="#service" class="btn btn-primary">Ver Serviços</a>
+          <a href="#about" class="btn btn-ghost">Saiba Mais
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><strong>450+</strong><span>Clientes</span></div>
+          <div class="hstat-div"></div>
+          <div class="hstat"><strong>680+</strong><span>Projetos</span></div>
+          <div class="hstat-div"></div>
+          <div class="hstat"><strong>20+</strong><span>Anos</span></div>
+        </div>
+      </div>
+
+      <!-- Right: floating card visual -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv-card hv-card--main">
+          <div class="hv-card-header">
+            <span class="hv-dot red"></span>
+            <span class="hv-dot yellow"></span>
+            <span class="hv-dot green"></span>
+            <span class="hv-card-title">primety.dashboard</span>
+          </div>
+          <div class="hv-card-body">
+            <div class="hv-line w70"></div>
+            <div class="hv-line w50"></div>
+            <div class="hv-chart">
+              <div class="hv-bar" style="height:55%"></div>
+              <div class="hv-bar" style="height:80%"></div>
+              <div class="hv-bar" style="height:65%"></div>
+              <div class="hv-bar" style="height:90%"></div>
+              <div class="hv-bar" style="height:70%"></div>
+              <div class="hv-bar active" style="height:100%"></div>
+            </div>
+            <div class="hv-metric">
+              <span class="hv-metric-label">Agentes de IA ativos</span>
+              <span class="hv-metric-value" style="color:var(--accent);">24/7</span>
+            </div>
+          </div>
+        </div>
+        <div class="hv-card hv-card--sm hv-card--tl">
+          <div class="hv-icon-wrap">💡</div>
+          <p>Inovação contínua</p>
+        </div>
+        <div class="hv-card hv-card--sm hv-card--br" style="min-width:160px;">
+          <div class="hv-icon-wrap">🤖</div>
+          <p style="font-weight:700; color:var(--accent);">Inteligência Artificial</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-col" aria-hidden="true">
+          <div class="about-img-wrap">
+            <div class="about-img-blob"></div>
+            <div class="about-img-card">
+              <div class="aig-row">
+                <div class="aig-icon">📐</div>
+                <div>
+                  <p class="aig-label">Processos</p>
+                  <p class="aig-val">Metodologia ágil</p>
+                </div>
+              </div>
+              <div class="aig-bar-wrap">
+                <div class="aig-bar-label"><span>Satisfação do cliente</span><span>98%</span></div>
+                <div class="aig-bar"><div class="aig-bar-fill" style="width:98%"></div></div>
+              </div>
+              <div class="aig-bar-wrap">
+                <div class="aig-bar-label"><span>Prazo de entrega</span><span>95%</span></div>
+                <div class="aig-bar"><div class="aig-bar-fill" style="width:95%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <p class="section-eyebrow">Sobre Nós</p>
+          <h2 class="section-title">20 anos construindo<br/>o futuro digital</h2>
+          <p class="about-desc">
+            Somos uma empresa com mais de <strong>20 anos de experiência</strong> no
+            desenvolvimento de soluções tecnológicas, contando com uma equipe de
+            <strong>mais de 100 colaboradores</strong> especializados. Nosso compromisso
+            é entregar produtos de alta qualidade que transformam ideias em realidade.
+          </p>
+          <p class="about-desc">
+            Combinamos criatividade, tecnologia de ponta e metodologias ágeis
+            para impulsionar o crescimento do seu negócio com resultados mensuráveis.
+          </p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">💡</div>
+              <div>
+                <h4>Inovação</h4>
+                <p>Soluções criativas para desafios complexos</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">🚀</div>
+              <div>
+                <h4>Agilidade</h4>
+                <p>Entregas rápidas sem abrir mão da qualidade</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">🔒</div>
+              <div>
+                <h4>Confiança</h4>
+                <p>Duas décadas construindo relações sólidas</p>
+              </div>
+            </div>
+          </div>
+          <a href="#service" class="btn btn-primary">Nossos Serviços</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="service">
+    <div class="services-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">O que fazemos</p>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <p class="section-sub">
+          Pesquisa e desenvolvimento de novas soluções tecnológicas faz parte do nosso DNA.
+        </p>
+      </div>
+      <div class="services-grid">
+        <a class="service-card" href="servicos/desenvolvimento-web.html">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Desenvolvimento Web</h3>
+          <p>Sites e aplicações web modernas, responsivas e de alto desempenho.</p>
+          <span class="sc-tag">Web</span>
+        </a>
+        <a class="service-card" href="servicos/aplicativos-mobile.html">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="17" r="1"/></svg>
+          </div>
+          <h3>Aplicativos Mobile</h3>
+          <p>Apps nativos e híbridos para iOS e Android com experiência intuitiva.</p>
+          <span class="sc-tag">Mobile</span>
+        </a>
+        <a class="service-card" href="servicos/solucoes-em-nuvem.html">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <h3>Soluções em Nuvem</h3>
+          <p>Infraestrutura escalável, segura e integrada com as principais plataformas cloud.</p>
+          <span class="sc-tag">Cloud</span>
+        </a>
+        <a class="service-card" href="servicos/ui-ux-design.html">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </div>
+          <h3>UI / UX Design</h3>
+          <p>Interfaces elegantes centradas no usuário para maximizar conversões.</p>
+          <span class="sc-tag">Design</span>
+        </a>
+        <a class="service-card" href="servicos/inteligencia-artificial.html">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/><path d="M22 6l-3 3-3-3"/></svg>
+          </div>
+          <h3>Inteligência Artificial</h3>
+          <p>Automação e análise de dados com IA para decisões mais inteligentes.</p>
+          <span class="sc-tag">IA</span>
+        </a>
+        <a class="service-card" href="servicos/consultoria-tecnica.html">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Consultoria Técnica</h3>
+          <p>Assessoria especializada para arquitetura, tecnologia e processos de TI.</p>
+          <span class="sc-tag">Consultoria</span>
+        </a>
+        <a class="service-card" href="servicos/service-desk-noc.html">
+          <div class="sc-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.14-.95a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Service Desk &amp; NOC</h3>
+          <p>Suporte técnico e monitoramento de infraestrutura 24/7 com SLA garantido.</p>
+          <span class="sc-tag">Suporte</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTERS -->
+  <section class="counters">
+    <div class="counters-bg" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path fill="rgba(99,102,241,.07)" d="M0,160L60,170.7C120,181,240,203,360,197.3C480,192,600,160,720,144C840,128,960,128,1080,138.7C1200,149,1320,171,1380,181.3L1440,192L1440,320L0,320Z"/>
+        <path fill="rgba(99,102,241,.04)" d="M0,224L80,213.3C160,203,320,181,480,181.3C640,181,800,203,960,208C1120,213,1280,203,1360,197.3L1440,192L1440,320L0,320Z"/>
+      </svg>
+    </div>
+    <div class="container counters-grid">
+      <div class="counter-item">
+        <span class="counter-number" data-target="450">450</span><span class="counter-plus">+</span>
+        <p>Clientes Satisfeitos</p>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="680">680</span><span class="counter-plus">+</span>
+        <p>Projetos Entregues</p>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="750">750</span><span class="counter-plus">+</span>
+        <p>Projetos Finalizados</p>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="20">20</span><span class="counter-plus">+</span>
+        <p>Anos de Experiência</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-content container">
+      <div class="cta-text">
+        <h3>Pronto para transformar sua ideia em produto?</h3>
+        <p>Fale com nossa equipe e receba uma proposta personalizada.</p>
+      </div>
+      <a href="#contact" class="btn btn-white">Fale Conosco →</a>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="section partners">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Ecossistema</p>
+        <h2 class="section-title">Parceiros &amp; Tecnologias</h2>
+      </div>
+      <div class="partners-track">
+        <div class="partners-logos">
+          <div class="partner-logo">
+            <svg viewBox="0 0 24 24" fill="#3DDC84"><path d="M17.523 15.341c-.551 0-.999-.448-.999-1s.448-.999.999-.999c.551 0 .999.448.999.999 0 .552-.448 1-.999 1m-11.046 0c-.551 0-.999-.448-.999-1s.448-.999.999-.999c.551 0 .999.448.999.999 0 .552-.448 1-.999 1M17.928 9.32l1.997-3.459a.416.416 0 0 0-.153-.568.416.416 0 0 0-.568.152L17.182 8.95C15.59 8.244 13.853 7.851 12 7.851s-3.59.393-5.136 1.099L4.842 5.445a.416.416 0 0 0-.568-.152.416.416 0 0 0-.152.568l1.997 3.459C2.689 11.187.343 14.659 0 18.761h24c-.343-4.102-2.689-7.574-6.072-9.441"/></svg>
+            <svg viewBox="0 0 24 24" fill="#555555"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.54 9.103 1.519 12.09 1.013 1.46 2.208 3.09 3.792 3.029 1.52-.065 2.09-.987 3.925-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.6 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+            Mobile
+          </div>
+          <div class="partner-logo">
+            <svg viewBox="0 0 24 24" fill="#ED8B00"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.89 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z"/></svg>
+            Java
+          </div>
+          <div class="partner-logo">
+            <svg viewBox="0 0 24 24" fill="#512BD4"><path d="M24 8.77h-2.468v7.565h-1.425V8.77h-2.462V7.53H24zm-6.852 7.565h-4.821V7.53h4.63v1.24h-3.205v2.494h2.953v1.234h-2.953v2.604h3.396zm-6.708 0H8.882L4.78 9.863a2.896 2.896 0 0 1-.258-.51h-.036c.032.189.048.592.048 1.21v5.772H3.157V7.53h1.659l3.965 6.32c.167.261.275.442.323.54h.024c-.04-.233-.06-.629-.06-1.185V7.53h1.372zm-8.703-.693a.868.868 0 0 1-.868.868.864.864 0 0 1-.869-.868.868.868 0 0 1 .869-.871.871.871 0 0 1 .868.871z"/></svg>
+            .NET
+          </div>
+          <div class="partner-logo">
+            <svg viewBox="0 0 24 24" fill="#4285F4"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>
+            Google
+          </div>
+          <div class="partner-logo">
+            <svg viewBox="0 0 24 24" fill="#FF9900"><path d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.064.056.128.056.184 0 .08-.048.16-.152.24l-.504.336a.383.383 0 0 1-.208.064c-.08 0-.16-.04-.24-.112a2.47 2.47 0 0 1-.288-.376 6.18 6.18 0 0 1-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.272 0 .551.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.030-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 0 1-.28.104.488.488 0 0 1-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 0 1 .224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 0 1 1.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 0 0-.735-.136 6.02 6.02 0 0 0-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 0 1-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 0 1 .32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 0 1 .311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 0 1-.056.2l-1.923 6.17c-.048.16-.104.263-.168.311a.51.51 0 0 1-.303.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 0 1-.048-.224v-.407c0-.167.063-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.271.12.566.215.878.279.319.064.63.096.95.096.502 0 .894-.088 1.165-.264a.86.86 0 0 0 .415-.758.777.777 0 0 0-.215-.559c-.144-.151-.416-.287-.806-.415l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 0 1-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 0 1 .24.2.43.43 0 0 1 .071.263v.375c0 .168-.063.256-.183.256a.83.83 0 0 1-.303-.096 3.652 3.652 0 0 0-1.526-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167z"/></svg>
+            AWS
+          </div>
+          <div class="partner-logo">
+            <svg viewBox="0 0 24 24" fill="#0078D4"><path d="M6.5 20Q4.22 20 2.61 18.43 1 16.85 1 14.58q0-1.95 1.17-3.48 1.18-1.53 3.08-1.95.42-2.08 2.05-3.36Q8.92 4.5 11 4.5q2.5 0 4.25 1.75T17 10.5h.5q1.88 0 3.19 1.31Q22 13.12 22 15q0 1.88-1.31 3.19Q19.38 19.5 17.5 19.5h-11z"/></svg>
+            Azure
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Fale com a gente</p>
+        <h2 class="section-title">Entre em Contato</h2>
+        <p class="section-sub">Vamos transformar sua ideia em realidade. Resposta em até 24h.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-item">
+            <div class="info-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Localização</h4>
+              <p>Av. Das Nações Unidas, 12.551 – 17º andar<br/>Brooklin Paulista – São Paulo – SP<br/>CEP: 04578-000</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon-wrap info-icon-wrap--wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.852L.057 23.516a.75.75 0 0 0 .921.899l5.765-1.505A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.944 9.944 0 0 1-5.092-1.395l-.364-.217-3.773.985.999-3.671-.238-.378A9.944 9.944 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            </div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://api.whatsapp.com/send?phone=5511973136296&text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Primety." target="_blank" rel="noopener noreferrer" class="info-link">+55 11 97313-6296</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>E-mail</h4>
+              <p>contato@primety.com.br</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <h4>Website</h4>
+              <p>www.primety.com.br</p>
+            </div>
+          </div>
+          <div class="contact-highlight">
+            <p>Atendimento rápido e personalizado para o seu projeto.</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nome</label>
+              <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Assunto</label>
+            <input type="text" id="subject" name="subject" placeholder="Como podemos ajudar?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Descreva seu projeto ou dúvida..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+          <div class="form-feedback" id="formFeedback"></div>
+        </form>
+      </div>
+
+      <!-- MAPA -->
+      <div class="contact-map">
+        <iframe
+          title="Localização Primety"
+          src="https://www.google.com/maps?q=Av.+Das+Na%C3%A7%C3%B5es+Unidas,+12551,+Brooklin+Paulista,+S%C3%A3o+Paulo,+SP,+04578-000&output=embed"
+          width="100%"
+          height="340"
+          style="border:0;"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-top-inner">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">Prime<span>ty</span></a>
+          <p>Transformando ideias em soluções tecnológicas há mais de 20 anos.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Navegação</h5>
+            <a href="#home">Home</a>
+            <a href="#about">Sobre Nós</a>
+            <a href="#service">Serviços</a>
+            <a href="#contact">Contato</a>
+          </div>
+          <div class="footer-col">
+            <h5>Serviços</h5>
+            <a href="servicos/desenvolvimento-web.html">Desenvolvimento Web</a>
+            <a href="servicos/aplicativos-mobile.html">Aplicativos Mobile</a>
+            <a href="servicos/solucoes-em-nuvem.html">Soluções em Nuvem</a>
+            <a href="servicos/ui-ux-design.html">UI / UX Design</a>
+            <a href="servicos/inteligencia-artificial.html">Inteligência Artificial</a>
+            <a href="servicos/consultoria-tecnica.html">Consultoria Técnica</a>
+            <a href="servicos/service-desk-noc.html">Service Desk &amp; NOC</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Primety. Todos os direitos reservados.</p>
+        <p>Desenvolvido por <strong>Primety</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>
